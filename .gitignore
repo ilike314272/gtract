@@ -1,0 +1,43 @@
+# VS Code workspace & cache
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# CMake build directories & generated files
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+CMakeScripts/
+CMakeUserPresets.json
+
+# Visual Studio (if opened in VS later)
+.vs/
+*.sln
+*.vcxproj*
+*.user
+
+# Compiled C++ binaries & object files
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# OS files
+.DS_Store
+Thumbs.db
