@@ -43,4 +43,4 @@ CMakeUserPresets.json
 Thumbs.db
 
 # Libraries
-templib/
+templib
